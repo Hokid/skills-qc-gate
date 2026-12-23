@@ -1,0 +1,12 @@
+{
+  "name": "qc-gate",
+  "description": "QC skills for AI-written code",
+  "owner": { "name": "Hokid" },
+  "plugins": [
+    {
+      "name": "qc-gate",
+      "source": "./",
+      "description": "Get a clear test plan for every AI-written change, and a guide that walks you through it."
+    }
+  ]
+}

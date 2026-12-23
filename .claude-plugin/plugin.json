@@ -1,0 +1,18 @@
+{
+  "name": "qc-gate",
+  "description": "Get a clear test plan for every AI-written change, and a guide that walks you through it.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Hokid"
+  },
+  "homepage": "https://github.com/Hokid/skills-qc-gate",
+  "repository": "https://github.com/Hokid/skills-qc-gate",
+  "license": "MIT",
+  "keywords": [
+    "qc",
+    "quality-control",
+    "testing",
+    "acceptance",
+    "review"
+  ]
+}
