@@ -1,7 +1,7 @@
 {
   "name": "qc-gate",
   "description": "Get a clear test plan for every AI-written change, and a guide that walks you through it.",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "author": {
     "name": "Hokid"
   },
