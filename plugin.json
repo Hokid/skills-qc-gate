@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "qc-gate",
+  "version": "0.9.0",
+  "description": "Get a clear test plan for every AI-written change, and a guide that walks you through it.",
+  "author": {
+    "name": "Hokid"
+  },
+  "homepage": "https://github.com/Hokid/skills-qc-gate",
+  "repository": "https://github.com/Hokid/skills-qc-gate",
+  "license": "MIT",
+  "keywords": [
+    "qc",
+    "quality-control",
+    "testing",
+    "acceptance",
+    "review"
+  ]
+}

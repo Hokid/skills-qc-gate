@@ -17,7 +17,7 @@ scripts/check.sh || die "a check failed"
 
 python3 - "$version" <<'PY'
 import json, pathlib, sys
-for name in ('.claude-plugin/plugin.json', '.antigravity-plugin/plugin.json'):
+for name in ('plugin.json', '.claude-plugin/plugin.json', '.antigravity-plugin/plugin.json'):
     path = pathlib.Path(name)
     data = json.loads(path.read_text())
     if data['version'] != sys.argv[1]:

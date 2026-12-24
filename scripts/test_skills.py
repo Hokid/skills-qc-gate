@@ -34,10 +34,10 @@ class SkillsTest(unittest.TestCase):
                 self.assertNotRegex(path.read_text(), r'\$\{?(CLAUDE_|ARGUMENTS)')
 
     def test_manifests_carry_one_name_and_version(self):
-        claude, antigravity = (json.loads((ROOT / p).read_text())
-                          for p in ('.claude-plugin/plugin.json', '.antigravity-plugin/plugin.json'))
-        for key in ('name', 'version'):
-            self.assertEqual(claude[key], antigravity[key])
+        manifests = [json.loads((ROOT / p).read_text()) for p in
+                     ('plugin.json', '.claude-plugin/plugin.json', '.antigravity-plugin/plugin.json')]
+        for key in ('name', 'version', 'description'):
+            self.assertEqual(len({m[key] for m in manifests}), 1, key)
 
 
 if __name__ == '__main__':
